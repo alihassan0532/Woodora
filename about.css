@@ -1,0 +1,115 @@
+/* ABOUT PAGE */
+.about-hero{
+    min-height: 65vh;
+    background-image: linear-gradient(rgba(41, 39, 35, 0.48), rgba(41, 39, 35, 0.48)), url(https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80);
+    background-position: center; background-repeat: no-repeat; background-size: cover;
+    border-radius: 20px; margin: 20px 20px;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+}
+.about-hero-content{
+    max-width: 750px; padding: 40px 25px;
+}
+.about-small-title{
+    color: #9C8B77; font-size: 13px; font-weight: bold; letter-spacing: 3px; margin-bottom: 15px;
+}
+.about-hero .about-small-title{
+    color: #EAE0D3;
+}
+.about-hero h1{
+    color: #FFFFFF; font-size: 52px; margin-bottom: 18px;
+}
+.about-hero-content > p:last-child{
+    color: #F6F1EA; font-size: 18px; line-height: 1.7;
+}
+.about-story{
+    display: flex; align-items: center; gap: 50px; padding: 80px 7%;
+}
+.about-story-image{
+    width: 50%;
+}
+.about-story-image img{
+    width: 100%; height: 430px; display: block; object-fit: cover; border-radius: 15px;
+}
+.about-story-text{
+    width: 50%;
+}
+.about-story-text h2, .about-philosophy h2, .craft-text h2, .about-cta h2{
+    color: #292723; font-size: 36px; margin-bottom: 18px;
+}
+.about-story-text p:not(.about-small-title), .craft-text p:not(.about-small-title){
+    color: #77745E; font-size: 16px; line-height: 1.8; margin-bottom: 15px;
+}
+.about-button{
+    display: inline-block; background-color: #57483B; color: #FFFFFF; text-decoration: none;
+    padding: 14px 25px; border-radius: 10px; margin-top: 12px; transition: all 0.3s ease;
+}
+.about-button:hover{
+    background-color: #292723;
+}
+.about-philosophy{
+    background-color: #EFE7DC; text-align: center; padding: 70px 6%;
+}
+.about-philosophy > .about-small-title, .about-cta > .about-small-title{
+    margin-bottom: 12px;
+}
+.philosophy-intro{
+    max-width: 720px; margin: 0 auto; color: #77745E; font-size: 16px; line-height: 1.8;
+}
+.about-values{
+    display: flex; justify-content: space-around; flex-wrap: wrap; gap: 25px; margin-top: 40px;
+}
+.value-card{
+    width: 300px; background-color: #FFFFFF; border-radius: 15px; padding: 30px 25px;
+    text-align: left; box-shadow: 0px 5px 15px rgba(87, 72, 59, 0.12); transition: all 0.3s ease;
+}
+.value-card:hover{
+    transform: translateY(-5px);
+}
+.value-number{
+    color: #B5A28D; font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+    font-size: 30px; margin-bottom: 15px;
+}
+.value-card h3{
+    color: #57483B; font-size: 21px; margin-bottom: 10px;
+}
+.value-card p{
+    color: #77745E; font-size: 15px; line-height: 1.7;
+}
+.about-craft{
+    display: flex; align-items: center; gap: 50px; padding: 80px 7%;
+}
+.craft-text, .craft-image{
+    width: 50%;
+}
+.craft-image img{
+    width: 100%; height: 400px; display: block; object-fit: cover; border-radius: 15px;
+}
+.about-text-link{
+    display: inline-block; color: #57483B; font-weight: bold; text-decoration: underline;
+    text-underline-offset: 5px; margin-top: 8px;
+}
+.about-cta{
+    background-color: #EAE0D3; text-align: center; padding: 65px 25px; margin: 20px;
+    border-radius: 15px;
+}
+.about-cta > p:not(.about-small-title){
+    max-width: 650px; margin: 0 auto; color: #77745E; font-size: 16px; line-height: 1.7;
+}
+
+@media screen and (max-width: 800px){
+    .about-story, .about-craft{
+        flex-direction: column; padding: 50px 25px; gap: 30px;
+    }
+    .about-story-image, .about-story-text, .craft-text, .craft-image{
+        width: 100%;
+    }
+    .about-story-image img, .craft-image img{
+        height: 320px;
+    }
+    .about-hero h1{
+        font-size: 38px;
+    }
+    .about-story-text h2, .about-philosophy h2, .craft-text h2, .about-cta h2{
+        font-size: 30px;
+    }
+}
